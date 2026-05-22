@@ -1,1 +1,41 @@
-/* You can add global styles to this file, and also import other style files */
+:root {
+    --brand-green: rgb(114, 221, 120);
+}
+
+/* NAVBAR */
+.navbar-custom {
+    background-color: var(--brand-green);
+}
+
+.navbar-custom .nav-link,
+.navbar-custom .navbar-brand {
+    color: white;
+}
+
+.navbar-custom .nav-link:hover {
+    color: #f5f5f5;
+}
+
+/* GOMBOK */
+.btn-brand {
+    background-color: var(--brand-green);
+    border-color: var(--brand-green);
+    color: white;
+}
+
+.btn-brand:hover {
+    background-color: rgb(90, 180, 95);
+    border-color: rgb(90, 180, 95);
+}
+
+/* KÉPEK */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* KÉPEK */
+img {
+    max-width: 100%;
+    height: auto;
+}
